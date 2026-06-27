@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title> Jaga ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<h1>💋Message For You🤍</h1>
+
+<div class="letter">
+
+<p>
+Happy Birthday Jagadesh pandiyan.🤍🌎 Ennada edho mela irunthu vilugudhe nu shock agatha
+adhu summa effects.😁😘
+
+"Ithula pathutu unaku cringekutty ah tha theriyum irunthalum nama alu ku ethachi pannanum nu thonuchii"
+Hehhe. Vera option unaku illa nee ithuellam poruthukitu tha aganum. Pudicha enkuda iru pudikala 
+nalum en kuda tha irukanum. No any other options. Naa ipdi wish pannuvenu nee expect pannirukamatta nu 
+nenaikiren. I love you as always chloo.🫂🥰😙💋
+Happy Birthday once again, my man.🌎💞
+
+</p>
+
+<audio controls autoplay loop>
+<source src="perfect.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+<script>
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="🤍💋";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=
+(Math.random()*3+3)+"s";
+
+document.querySelector(".hearts")
+.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
